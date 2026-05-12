@@ -1,0 +1,13 @@
+path: ../data
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 6
+names:
+  0: blight
+  1: curl
+  2: grey mildew
+  3: healthy
+  4: leaf spot
+  5: wilt
